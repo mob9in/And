@@ -1,0 +1,6 @@
+{
+  "name": "Framecraft",
+  "description": "Dark-studio Android photo editor for cropping, rotating, flipping, color adjustments, preset filters, and before/after comparisons with automated GitHub Actions APK releases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

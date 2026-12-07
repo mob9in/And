@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Framecraft</string>
+    <string name="home_tagline">DARKROOM STUDIO</string>
+    <string name="home_headline">Frame every detail with precision.</string>
+    <string name="home_subtitle">Crop, straighten, tune light, and grade color—100% on-device with zero clutter.</string>
+    <string name="home_open_photo">Open Photo</string>
+    <string name="home_try_sample">Try a Studio Sample</string>
+    <string name="home_sample_alpine">Alpine Dusk</string>
+    <string name="home_sample_alpine_meta">4:3 · Landscape</string>
+    <string name="home_sample_street">Kyoto Rain</string>
+    <string name="home_sample_street_meta">3:4 · Street</string>
+    <string name="home_sample_botanical">Sunlit Courtyard</string>
+    <string name="home_sample_botanical_meta">4:3 · Architecture</string>
+    <string name="home_hero_badge">READY TO EDIT</string>
+    <string name="home_feature_crop">Precision Crop</string>
+    <string name="home_feature_transform">Rotate &amp; Flip</string>
+    <string name="home_feature_adjust">Tone Controls</string>
+    <string name="home_feature_filters">9 Film Looks</string>
+    <string name="home_privacy_note">Processed privately on your device · Zero permissions needed</string>
+
+    <string name="tool_crop">Crop</string>
+    <string name="tool_transform">Transform</string>
+    <string name="tool_adjust">Adjust</string>
+    <string name="tool_filters">Filters</string>
+
+    <string name="action_back">Back to studio home</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_reset">Reset all edits</string>
+    <string name="action_export">Export</string>
+    <string name="action_apply_crop">Apply Crop</string>
+    <string name="action_reset_crop">Reset Frame</string>
+    <string name="action_compare">Compare</string>
+    <string name="badge_original">ORIGINAL</string>
+    <string name="badge_edited">EDITED</string>
+    <string name="action_rotate_left">Rotate Left</string>
+    <string name="action_rotate_right">Rotate Right</string>
+    <string name="action_flip_horizontal">Flip H</string>
+    <string name="action_flip_vertical">Flip V</string>
+
+    <string name="adjust_brightness">Brightness</string>
+    <string name="adjust_contrast">Contrast</string>
+    <string name="adjust_saturation">Saturation</string>
+    <string name="adjust_reset_slider">Reset adjustment</string>
+    <string name="filter_intensity">Intensity</string>
+
+    <string name="aspect_free">Free</string>
+    <string name="aspect_square">1:1</string>
+    <string name="aspect_4_3">4:3</string>
+    <string name="aspect_3_2">3:2</string>
+    <string name="aspect_16_9">16:9</string>
+    <string name="aspect_9_16">9:16</string>
+
+    <string name="filter_original">Original</string>
+    <string name="filter_vivid">Vivid</string>
+    <string name="filter_warm">Warm</string>
+    <string name="filter_cool">Cool</string>
+    <string name="filter_noir">Noir</string>
+    <string name="filter_fade">Fade</string>
+    <string name="filter_chrome">Chrome</string>
+    <string name="filter_cinema">Cinema</string>
+    <string name="filter_sepia">Sepia</string>
+
+    <string name="export_title">Export Photo</string>
+    <string name="export_dimensions">Output size: %1$d × %2$d px</string>
+    <string name="export_format">Format</string>
+    <string name="export_quality">JPEG Quality</string>
+    <string name="export_save_gallery">Save to Gallery</string>
+    <string name="export_share">Share</string>
+    <string name="export_saving">Saving…</string>
+    <string name="export_success">Saved to Pictures/Framecraft</string>
+    <string name="export_error">Could not save photo. Please try again.</string>
+    <string name="share_chooser_title">Share edited photo</string>
+    <string name="share_error">Could not prepare photo for sharing.</string>
+    <string name="load_error">Unable to open the selected image.</string>
+    <string name="loading_photo">Developing photo…</string>
+
+    <string name="discard_title">Discard unsaved edits?</string>
+    <string name="discard_message">Your current adjustments will be lost if you return to the studio home.</string>
+    <string name="discard_confirm">Discard</string>
+    <string name="discard_cancel">Keep Editing</string>
+
+    <string name="cd_hero_photo">Featured alpine dusk sample photograph</string>
+    <string name="cd_editor_photo">Photo currently being edited</string>
+    <string name="cd_filter_preview">Filter preview thumbnail</string>
+</resources>
